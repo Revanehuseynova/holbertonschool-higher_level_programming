@@ -1,5 +1,3 @@
 #!/usr/bin/python3
-str1 = "object-oriented"
-str2 = "with"
-str3 = "Python"
-print(str1 + " programming " + str2 + " " + str3)
+str = "Python is an interpreted, interactive, object-oriented programming language that combines remarkable power with very clear syntax"
+print(str[39:66] + str[106:112] + str[0:6])
